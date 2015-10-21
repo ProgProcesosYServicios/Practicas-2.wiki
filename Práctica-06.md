@@ -35,6 +35,6 @@ Modiica el método `entradaSeccionCritica(int)`:
 ```
 * Ejecuta el programa. ¿Funciona?
 
-* Ejecutalo en monoprocesador (con taskset o start /affinity). ¿Funciona ahora?
+* Ejecutalo en monoprocesador (con `taskset ` en Linux o start /affinity 0x1 en Windows ) ¿Funciona ahora?
 
 * Dónde está el problema?
