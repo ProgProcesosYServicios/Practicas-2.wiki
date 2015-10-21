@@ -1,4 +1,5 @@
-# Capítulo 2 Recursos compartidos y sincronización
+# Capítulo 2 
+Recursos compartidos y sincronización
 > 
 There is always a well-known solution to
 every human problem - ueat, plausible,
