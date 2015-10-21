@@ -26,5 +26,5 @@ protected void entradaSeccionCritica(int numHebra) {
 ```
 
 * Ejecuta el programa ¿Funciona?
-* Ejecutalo en monoprocesador (con taskset o start /affinity). ¿Funciona ahora?
+* Ejecutalo en monoprocesador (con `taskset ` en Linux o start /affinity 0x1 en Windows `java p05.Dekker3`). ¿Funciona ahora?
 * Eres capaz de explicar lo que ocurre?
