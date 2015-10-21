@@ -26,3 +26,5 @@ protected void entradaSeccionCritica(int numHebra) {
 ```
 
 * Ejecuta el programa ¿Funciona?
+* Ejecutalo en monoprocesador (con taskset o start /affinity). ¿Funciona ahora?
+* Eres capaz de explicar lo que ocurre?
