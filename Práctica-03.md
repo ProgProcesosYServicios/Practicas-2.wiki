@@ -62,8 +62,7 @@ hace una espera activa hasta que el turno sea el mismo que el identificador de n
 
 protected void entradaSeccionCritica(int numHebra) {
 
-		while(_turno != numHebra)
-			;//Thread.yield(); // Paliar un poco la espera activa en monoprocesador.
+		while(_turno != numHebra);
 		// ¡Nos toca!
 
 	} // entradaSeccionCritica
