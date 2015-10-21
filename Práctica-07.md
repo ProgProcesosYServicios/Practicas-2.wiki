@@ -13,7 +13,7 @@ Modifica el método `entradaSeccionCrítica(int)`:
 ```
 	protected void entradaSeccionCritica(int numHebra) {
 
-                //Simulamos que estamos dentro
+          //Simulamos que estamos dentro
 		_enSeccionCritica[numHebra].valor = true;
 
 		int otraHebra = numHebra ^ 0x1;
