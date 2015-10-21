@@ -69,7 +69,7 @@ Por su parte el programa principal tendrá que ajusta la creación de las hebras
 En el primer intento del algoritmo de Dekker se utiliza una variable (compartida) _turno que indica el identiñcador de la hebra que tiene el turno para entrar en la sección crítica. En `entradaSeccíonCritíca(int)` se
 hace una espera activa hasta que el turno sea el mismo que el identificador de nuestra hebra, y en `salídaSeccionCritica(int)` se modifica la variable del turno para cederlo a la hebra siguiente:
 
-``
+```
 
 protected void entradaSeccionCritica(int numHebra) {
 
@@ -90,7 +90,7 @@ protected void entradaSeccionCritica(int numHebra) {
 	protected volatile int _turno = 0;
 
 
-``
+```
 
 * Haz una copia del proyecto de la práctica 2.1 y renombra la clase principal a Dekker1.
 
