@@ -33,7 +33,7 @@ el **algoritmo de Dekker**.
 
 Este algoritmo es pedagógico porque suele presentarse de manera escalonada, y sirve para demostrar las dificultades que surgen en la programación concurrente. Pero no es útil en la práctica porque) entre otras cosas, exige conocer de antemano las hebras que cooperan y cuál esta entrando (o saliendo) en cada momento de la sección crítica. Esto nos lleva a tener que retocar el método run() a:
 
-``
+```
 	public void run() {
 
 		int numHebra;
@@ -49,10 +49,10 @@ Este algoritmo es pedagógico porque suele presentarse de manera escalonada, y s
 		}
 
 	} // run
-``
+```
 Por su parte el programa principal tendrá que ajusta la creación de las hebras:
 
-``
+```
 	public static void main(String[] args) throws InterruptedException {
 
 		//...
@@ -64,7 +64,7 @@ Por su parte el programa principal tendrá que ajusta la creación de las hebras
                  //...
        } // main
 
-``
+```
 
 En el primer intento del algoritmo de Dekker se utiliza una variable (compartida) _turno que indica el identiñcador de la hebra que tiene el turno para entrar en la sección crítica. En `entradaSeccíonCritíca(int)` se
 hace una espera activa hasta que el turno sea el mismo que el identificador de nuestra hebra, y en `salídaSeccionCritica(int)` se modifica la variable del turno para cederlo a la hebra siguiente:
