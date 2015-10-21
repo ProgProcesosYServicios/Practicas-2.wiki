@@ -16,7 +16,7 @@ Cuando se realiza un programa secuencial, este hecho no es importante; pero cuan
 
 Considera la clase siguiente:
 
-``
+```
 
 public class Clase {
 	
@@ -34,13 +34,13 @@ public class Clase {
 	}
 
 } // class Clase
-``
+```
 
 Si una hebla llama a cambia() y otra a calcula(), ¿qué valores podría recibir como repuesta esta última?
 
 considera ahora el siguiente código:
 
-``
+```
 public class Clase {
 
 	static int x = 0, y = 0;	
@@ -57,6 +57,6 @@ public class Clase {
 
 } // class Clase
 
-``
+```
 
 ¿Qué valores podría obtener la hebra que llama a calcula() si otra ha llamado a cambia()?¿Y si declaráramos volatile los atributos?
