@@ -1,5 +1,4 @@
-Práctica 2.3: Exclusión mutua: el algoritmo de Dekker (primer
-intento)
+## Práctica 2.3: Exclusión mutua: el algoritmo de Dekker (primer intento)
 
 En la práctica 2.1 conseguimos un programa que sufría de condiciones de carrera continuamente) algo que nos permite probar nuestros intentos para evitarla.
 
