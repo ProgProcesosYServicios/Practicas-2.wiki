@@ -64,7 +64,7 @@ pocas veces, y cuando lo hacen es virtualmente imposible averiguar que ha ocurri
 Para conseguir una condición de carrera de este tipo (de actualización perdida) lo que vamos a hacer es intentar distanciar en el tiempo el momento en el que se lee el valor de una variable y el momento en el que se modifica
 con el nuevo valor tras realizar un cálculo:
 
-`
+```
 package p01;
 
 public class CondicionDeCarrera implements Runnable {
@@ -135,7 +135,7 @@ public class CondicionDeCarrera implements Runnable {
 	 * ambas terminen y mira el valor sumado final, comprobando si es
 	 * el esperado.
 	 * 
-	 * @param args ParÃ¡metros de la aplicaciÃ³n. Se ignoran.
+	 * @param args ParÃ¡metros de la aplicación. Se ignoran.
 	 * @throws InterruptedException
 	 */
 	public static void main(String[] args) throws InterruptedException {
@@ -159,7 +159,7 @@ public class CondicionDeCarrera implements Runnable {
 		System.out.println("EsperÃ¡bamos " + resultadoEsperado);
 
 		if (racer.getSuma() != resultadoEsperado)
-			System.out.println("Â¡Â¡Â¡NO COINCIDEN!!!");
+			System.out.println("¡¡¡NO COINCIDEN!!!");
 		
 	} // main
 
@@ -175,4 +175,4 @@ public class CondicionDeCarrera implements Runnable {
 	
 } // CondicionDeCarrera
 
-`
+```
