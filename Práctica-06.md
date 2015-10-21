@@ -1,4 +1,4 @@
-## Práctica 2.6: Exclusión mutua: el algoritmo de Dekker (cuarto intento)  ## 
+## Práctica 2.6: Exclusión mutua: el algoritmo de Dekker (cuarto intento)  
 
 La solución anterior no funciona porque sufre interbloqueo. El punto delicado en este caso está al inicio del método enSeccion€ritica(int). Si las dos hebras, simultáneamente ponen a cierto sus banderas, luego quedarán
 indefinidamente esperando a que la otra salga de la sección crítica. En monoprocesador es difícil que el azar genere interbloqueo, pero puedes forzarlo añadiendo un Thread.yield() en la línea 4.
@@ -33,7 +33,7 @@ Modiica el método `entradaSeccionCritica(int)`:
 
 	} // entradaSeccionCritica
 ```
-* Ejecuta el programa. ¿Funciona?
+* Ejecuta el programa. `java p06.Dekker4` ¿Funciona?
 
 * Ejecutalo en monoprocesador (con `taskset ` en Linux o start /affinity 0x1 en Windows ) ¿Funciona ahora?
 
