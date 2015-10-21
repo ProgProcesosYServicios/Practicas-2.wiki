@@ -38,6 +38,6 @@ En lugar de un único entero `_turno`, ahora necesitamos un booleana para cada u
 ```
 
 * Crea el constructor de la clase para inicializar `_enSeccionCritica`. Hemos necesitado crear la clase interna `Flag ` porque un array volatil hace volátil la referencia al array, no los elementos que contiene, que es lo que nosotros necesitamos.
-* Ejecuta el programa. ¿Funciona?
-* Ejecutalo en monoprocesador (con `taskset `en linux o `start /affinity 0x1` en windows `java p04.Dekker2`). ¿Funciona ahora?
+* Ejecuta el programa. [carpeta bin del proyecto]`java p04.Dekker2` ¿Funciona?
+* Ejecutalo en monoprocesador (con `taskset `en linux o `start /affinity 0x1` en windows ). ¿Funciona ahora?
 * Eres capaz de explicar lo que ocurre?
