@@ -60,3 +60,12 @@ una impresora por parte de dos procesos diferentes e independientes. Entre ellos
 [práctica 02](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-02)
 
 [práctica 03](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-03)
+
+[práctica 04](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-04)
+
+[práctica 05](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-05)
+
+[práctica 06](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-06)
+
+[práctica 07](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-07)
+
