@@ -121,3 +121,22 @@ public class CondicionDeCarrera implements Runnable {
 } // CondicionDeCarrera
 
 ```
+
+Algunos comentarios del código:
+
+Por comodidad, tenemos una única clase que hereda de Runnable yque, además, tiene el método main.
+
+El main crea una única instancia de su clase, y la lanza dos veces, con dos Thread diferentes. De ese modo, las dos comparten el mismo objeto, que hace las veces de “recurso compartido”.
+
+El único atributo del objeto es _suma. El método run() modifica ese atributo sumándole NUM_VECES veces el valor de NUMERO_SUMADO (ambas constantes).
+
+Como hay dos hebras, y al principio _suma vale 0, al terminar ambas hebras _suma deberia valer 2*NUMERO_SUMADO*NUM_VECES. En el programa principal esperamos a que las dos hebras terminen, y comprobamos si es así.
+
+En el método run() las sumas se hacen con un for sumando de uno en uno.
+
+Crea un proyecto nuevo en Eclipse, escribe el código y pruebalo. Ejecutalo también usando taskset o start /AFFINITY para comprobar los resultados con un único procesador. El programa deberia quejarse de que el valor
+esperado no es igual al obtenido, lo que indica una condición de carrera.
+
+Si no lo consigues, haz más grande la constante NUMERO_SUMADO y/o añade Thread.yíeld() ; en la línea 14 (fuera del for).
+
+Eres capaz de describir por que se produce el problema?
