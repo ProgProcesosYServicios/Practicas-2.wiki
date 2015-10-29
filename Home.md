@@ -25,14 +25,14 @@ sincronización. Lo mismo ocurre si estamos en un sistema monoprocesador en el q
 
 En general, existen los siguientes problemas:
 
-* ** Necesidad de exclusión mutua**: se debe garantizar que las hebras utilizan los recursos compartidos de una en una, y no simultáneamente. Si una hebra esta usando un determinado recurso y otra lo necesita, tendrá que esperar. Las porciones de código en los que una hebra hace uso de un recurso que debe ser utilizado en exclusión mutua se conocen como secciones criticas.
+* **Necesidad de exclusión mutua**: se debe garantizar que las hebras utilizan los recursos compartidos de una en una, y no simultáneamente. Si una hebra esta usando un determinado recurso y otra lo necesita, tendrá que esperar. Las porciones de código en los que una hebra hace uso de un recurso que debe ser utilizado en exclusión mutua se conocen como secciones criticas.
 
 * **Interbloqueos**: la necesidad de exclusión mutua puede ocasionar inter-
 bloqueos si dos hebras necesitan, simultáneamente, más de un recurso.
 Cada hebra podía reservar uno de los recursos y quedar esperando
 indefinidamente a que el otro quede libre.
 
-* **Inanición **una hebra no debería esperar indefinidamente a que se le conceda el uso de un recurso. Hay dos variantes:
+* **Inanición**una hebra no debería esperar indefinidamente a que se le conceda el uso de un recurso. Hay dos variantes:
 
 1. Inanición en presencia de contención: un recurso muy solicitado es concedido una y otra vez a una o varias de las hebras solicitantes, y no es entregada nunca a otra. Es la más conocida.
 
