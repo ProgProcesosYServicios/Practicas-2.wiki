@@ -8,18 +8,11 @@ La condición de carrera se producía porque el campo` _suma` era leído primero
 
 	public void run() {
 
-		int numHebra;
-		if (Thread.currentThread().getName().equals("Hebra0"))
-			numHebra = 0;
-		else
-			numHebra = 1;
-		
 		for (int i = 1; i <= NUM_VECES; ++i) {
 			entradaSeccionCritica(numHebra);
 			_suma = sumaN(_suma, NUMERO_SUMADO);
 			salidaSeccionCritica(numHebra);
-		}		
-		
+		}			
 
 	} // run
 ```
