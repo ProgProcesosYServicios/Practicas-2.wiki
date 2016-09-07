@@ -39,12 +39,12 @@ En concreto, en lugar de intentar resolver el problema de la exclusión mutua de
 de vista de los recursos. Tendremos una variable _cerro jo que indica si hay alguien usando en este momento el recurso compartido 0 no. La variable valdrá 1 si nadie la está usando y 0 si está en uso. Esta asignación es con-
 traria al funcionamiento habitual de los booleanos, pero encaja mejor con el funcionamiento clásico de la instrucción Test and set.
 
-* Haz una copia del proyecto de la práctica 2.3. Renombra la clase principal a TestAndSet.
+* Haz una copia del proyecto de la [práctica 2.3](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-03). Renombra la clase principal a _TestAndSet_.
 
-* Los métodos de entrada y salida de la sección crítica ya no necesitan saber que hebra quiere entrar o salir, debido al cambio de filosofía. Elimina el parámetro pasado en el método run (); también puedes (aunque
+* Los métodos de entrada y salida de la sección crítica ya _no necesitan_ saber que hebra quiere entrar o salir, debido al cambio de filosofía. Elimina el parámetro pasado en el método `run ();` también puedes (aunque
 no es necesario) quitar el establecimiento del nombre en la creación de las hebras.
 
-* Renombra el atributo _turno por _cerrojo, y programa las nuevas versiones de los métodos de entrada y salida de la sección crítica:
+* Renombra el atributo `_turno `por `_cerrojo,` y programa las nuevas versiones de los métodos de entrada y salida de la sección crítica:
 
 ```
 protected void entradaSeccionCritica() {
@@ -71,17 +71,38 @@ protected boolean testAndSet() {
 
 Prueba la práctica sobre un único procesador) y sobre varios. ¿Funciona?
 
-Es muy probable que con un solo procesador te haya funcionado bien, pero que no lo haya hecho con varios. El problema esta en el if de la línea 15; puede ocurrir que dos hebras comprueben ¿¿ la vez el estado del atributo
-cerrojo, lo vean en 0 y lo pongan los dos en 1, entrando a la vez en la
+Es muy probable que con un solo procesador te haya funcionado bien, pero que no lo haya hecho con varios. El problema esta en el if de la línea 15; puede ocurrir que dos hebras comprueben ¿ la vez el estado del atributo
+`_cerrojo`, lo vean en 0 y lo pongan los dos en 1, entrando a la vez en la
 sección crítica.
 
-Es por esto por lo que es muy importante que la instrucción Test and set sea atómica. Java proporciona el paquete java.util.concurrent.atomic desde la versión 1.5. Contiene una serie de clases con Operaciones que en-
-vuelven valores volatile y los dotan de operaciones atómicas tal y como necesitamos aquí. Por ejemplo) la clase Atomic1nteger tiene un método compareAndset() que es, en esencia, similar a la instrucción Test and set
+Es por esto por lo que es muy importante que la instrucción Test and set sea atómica. Java proporciona el paquete `java.util.concurrent.atomic `desde la versión 1.5. Contiene una serie de clases con Operaciones que en-
+vuelven valores `volatile` y los dotan de operaciones atómicas tal y como necesitamos aquí. Por ejemplo) la clase `AtomicInteger` tiene un método `compareAndset() `que es, en esencia, similar a la instrucción Test and set
 mencionada antes, pero con la posibilidad de especificar el valor esperado y el nuevo (en lugar de que tengan que ser 0 y 1 respectivamente). Las implementaciones de los métodos hacen uso de código nativo que podría terminar
 usando instrucciones máquina específicas (y rápidas).
 
-Modifica el código de la práctica para que en lugar de utilizar una variable de tipo entero se utilice un Atomíc1nteger, que comience con el valor 0.
+1.- Modifica el código de la práctica para que en lugar de utilizar una variable de tipo entero se utilice un `AtomicInteger`, que comience con el valor 0.
 
-Adapta el método de salida de la sección crítica tras el cambio del tipo de _cerrojo.
+2.- Adapta el método de salida de la sección crítica tras el cambio del tipo de `_cerrojo.`
 
-Modifica el método testAnd$et () para que utilice el método mencionado, compareAnd$et (), de la clase Atomic1nteger.
+3.- Modifica el método `testAndSet()` para que utilice el método mencionado, `compareAndSet()`, de la clase `AtomicInteger`.
+
+```
+protected void salidaSeccionCritica() {
+		
+		_cerrojo.set(0);
+		
+	} // salidaSeccionCritica
+
+
+	protected boolean testAndSet() {
+		
+		// Java garantiza atomicidad en esta operación.
+		return _cerrojo.compareAndSet(0,1);
+
+	}
+
+	protected AtomicInteger _cerrojo = new AtomicInteger(0);
+
+```
+
+4.- Prueba el programa. ¿Funciona ahora?
