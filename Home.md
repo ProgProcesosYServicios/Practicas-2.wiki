@@ -77,4 +77,4 @@ una impresora por parte de dos procesos diferentes e independientes. Entre ellos
 
 [Práctica 11: Quitando la espera activa en Test and Set](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-11)
 
-[Práctica 12: Exlusión mutua "atómica"](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-12)
+[Práctica 12: Exclusión mutua "atómica"](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-12)
