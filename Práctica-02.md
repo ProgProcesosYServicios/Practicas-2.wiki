@@ -36,7 +36,9 @@ public class Clase {
 } // class Clase
 ```
 
-Si una hebla llama a cambia() y otra a calcula(), ¿qué valores podría recibir como repuesta esta última?
+Si una hebra llama a cambia() y otra a calcula(), ¿qué valores podría recibir como repuesta esta última?
+
+> (0,0), (0,3), (0,4), (3,3), (3,4), (4,4)
 
 considera ahora el siguiente código:
 
@@ -60,3 +62,7 @@ public class Clase {
 ```
 
 ¿Qué valores podría obtener la hebra que llama a calcula() si otra ha llamado a cambia()?¿Y si declaráramos volatile los atributos?
+
+> (0,0), (3,0), (0,4), (3,4)
+
+> Si las declaramos como volatil la pareja (0,4) no se puede dar.
