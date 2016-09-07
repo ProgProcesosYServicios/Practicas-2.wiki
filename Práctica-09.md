@@ -1,4 +1,4 @@
-# Práctica 2.11: Evitando la espera activa
+# Práctica 2.09: Evitando la espera activa
 
 Las soluciones que hemos visto para la exclusión mutua hacen espera activa. Las llamadas & yield alivian el problema considerablemente en sistemas monoprocesador, pero en sistemas multiprocesador el `yield`, si hay procesadores libres no sirve para nada: el sistema Operativo volverá a planificar la misma hebra al tener recursos ociosos para ella.
 
