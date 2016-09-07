@@ -33,11 +33,10 @@ Instrucción de intercambiar: consiste en intercambiar el valor de un registro d
 del registro), y el hardware garantiza el bloqueo del bus de datos para evitar interferencias de otros procesadores.
 
 Haciendo uso de este tipo de instrucciones, se pueden programar versiones particulares de nuestros métodos de entrada y salida de la sección crítica) de manera que el resto de hebras no relacionadas con el recurso que se comparte
-puedan continuar. Para eso, hay que cambiar el modelo) acercándonos al funcionamiento de los semáforos que veremos más adelante.
+puedan continuar. Para eso, hay que cambiar el modelo, acercándonos al funcionamiento de los semáforos que veremos más adelante.
 
 En concreto, en lugar de intentar resolver el problema de la exclusión mutua desde el punto de vista de las hebras (quién tiene el turno, y si quiere o no una hebra entrar en la sección crítica) pasamos a verlo desde el punto
-de vista de los recursos. Tendremos una variable _cerro jo que indica si hay alguien usando en este momento el recurso compartido 0 no. La variable valdrá 1 si nadie la está usando y 0 si está en uso. Esta asignación es con-
-traria al funcionamiento habitual de los booleanos, pero encaja mejor con el funcionamiento clásico de la instrucción Test and set.
+de vista de los recursos. Tendremos una variable _cerro jo que indica si hay alguien usando en este momento el recurso compartido 0 no. La variable valdrá 1 si nadie la está usando y 0 si está en uso. Esta asignación es contraria al funcionamiento habitual de los booleanos, pero encaja mejor con el funcionamiento clásico de la instrucción Test and set.
 
 * Haz una copia del proyecto de la [práctica 2.3](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-03). Renombra la clase principal a _TestAndSet_.
 
