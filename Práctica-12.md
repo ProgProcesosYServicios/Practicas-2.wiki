@@ -40,7 +40,7 @@ En esta práctica vamos a sustituir el atributo long _suma por un objeto de la c
 
 1.- Modifica el código de la práctica para que el atributo _suma sea un objeto de la clase `java.util.concurrent.atomic.LongInteger.`
 
-2.- Modifica el método `get()` para que devuelva el valor long almacenado en el nuevo objeto _suma.
+2.- Modifica el método `get()` para que devuelva el valor long almacenado en el nuevo objeto `_suma.`
 
 3.- Modifica el método run() para que en lugar de hacer la suma manual mente se utilice el método `addAndGet()` de la clase `AtomicLong`.
 
