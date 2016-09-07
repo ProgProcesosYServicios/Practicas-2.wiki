@@ -92,10 +92,15 @@ protected void entradaSeccionCritica(int numHebra) {
 
 * Ejecuta el programa varias veces (en multinúcleo) y comprueba que la condición de carrera ha desaparecido.
 
-* Ejecuta el programa en un solo núcleo (con taskset o start / af fínity). Comprueba la diferencia en velocidad. ¿A que es debido?
+* Ejecuta el programa en un solo núcleo (con taskset o start / affinity). Comprueba la diferencia en velocidad. ¿A que es debido?
+
+> Con varios procesadores funciona, pero con uno se queda bloqueado porque están los dos pidiendo el turno
 
 * El atributo _turno lo hemos declarado `volatile`. Quita este modificador y vuelve a probar la práctica. ¿Notas alguna diferencia?
 
-* Para paliar la penalización de la espera activa) añade `Thread.yield()` en el interior del bucle del método `entradaSeccionCritica()`.
+> Con varios procesadores funciona, pero con uno se queda bloqueado porque están los dos pidiendo el turno
+
+* Para paliar la penalización de la espera activa, añade `Thread.yield()` en el interior del bucle del método `entradaSeccionCritica()`.
 
 * Esta primera solución software a la exclusión mutua funciona. ¿Qué problemas le ves?
+
