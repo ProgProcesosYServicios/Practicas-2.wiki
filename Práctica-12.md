@@ -1,4 +1,4 @@
-# Práctica 12: Exlusión mutua "atómica"
+# Práctica 12: Exclusión mutua "atómica"
 
 La práctica 2.1 que motivó el estudio de la exclusión mutua estaba hecha de tal manera que pudiera conseguirse condiciones de carrera fácilmente incluso en sistemas monoprocesador. Sin embargo, el método estático sumaN
 no tiene ningún sentido más allá de intentar separar el instante de lectura de la variable que se va a modificar y su escritura con el nuevo valor.
