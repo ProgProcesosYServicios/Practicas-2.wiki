@@ -1,4 +1,4 @@
-# Práctica 11: Quitando la espera activa en Test and Set
+# Práctica 2.11: Quitando la espera activa en Test and Set
 
 En la [práctica 2.9](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-09) intentábamos quitar la espera activa a la solución de Peterson, aunque sin éxito debido al problema del resume() perdido.
 También podemos intentarlo con la solución de la [práctica 2.10](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-10). En ese caso las hebras ya no se conocen entre sí; lo que haremos será tener un nuevo atributo en el que las hebras guardarán para anotar que se han suspendido para que la otra la despierte. Una solución general (para más de dos hebras) utilizaría un conjunto (o una cola).
