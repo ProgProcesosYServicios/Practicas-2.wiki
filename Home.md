@@ -55,17 +55,26 @@ una impresora por parte de dos procesos diferentes e independientes. Entre ellos
 
 
 
-[práctica 01](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-01)
+[Práctica 2.1: Condiciones de carrera](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-01)
 
-[práctica 02](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-02)
+[Práctica 2.2: Comportamiento dela memoria: atributos volatile](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-02)
 
-[práctica 03](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-03)
+[Práctica 2.3: Exclusión mutua: el algoritmo de Dekker (primer intento)](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-03)
 
-[práctica 04](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-04)
+[Práctica 2.4: Exclusión mutua: el algoritmo de Dekker (segundo intento)](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-04)
 
-[práctica 05](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-05)
+[Práctica 2.5: Exclusión mutua: el algoritmo de Dekker (tercer intento)](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-05)
 
-[práctica 06](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-06)
+[Práctica 2.6: Exclusión mutua: el algoritmo de Dekker (cuarto intento)](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-06)
 
-[práctica 07](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-07)
+[Práctica 2.7: Exclusión mutua: el algoritmo de Dekker: solución final](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-07)
 
+[Práctica 2.8: Exclusión mutua: el algoritmo de Peterson](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-08)
+
+[Práctica 2.09: Evitando la espera activa](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-09)
+
+[Práctica 2.10: Exclusión mutua: soluciones hardware](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-10)
+
+[Práctica 11: Quitando la espera activa en Test and Set](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-11)
+
+[Práctica 12: Exlusión mutua "atómica"](https://github.com/ProgProcesosYServicios/Practicas-2/wiki/Pr%C3%A1ctica-12)
